@@ -1,0 +1,91 @@
+---
+title: "2026 Technical Working Group meeting"
+subtitle: "December 2026 meeting of the i3 TWG"
+author:
+  - Daniel P. Gross
+  - Matt Marx
+author-title: "Organizers"
+date: "2026-12-04"
+image: images/2026_twg.png
+categories: [workshop, technical-working-group, featured]
+featured: true
+---
+
+**December 4–5, 2026** · All times are Eastern.
+
+Royal Sonesta Hotel, Longfellow Room, 40 Edwin H. Land Blvd., Cambridge, MA. Online via Zoom and [NBER’s YouTube channel](https://www.youtube.com/nbervideos).
+
+Supported by the Alfred P. Sloan Foundation (grant #G-2024-22641).
+
+[NBER conference program and abstracts](https://www.nber.org/conferences/innovation-information-initiative-technical-working-group-meeting-fall-2026)
+
+---
+
+# Friday, December 4
+
+**3:55 pm** — Welcome and introductions
+
+## 4:00 pm — Mapping the Problem Space of Innovation
+
+Fabian Gaessler (Universitat Pompeu Fabra)
+
+## 4:30 pm — Inventor Life Course: A Verified Mortality Dataset for U.S. Inventors
+
+Guilherme Junqueira (University of Florida)
+
+## 5:00 pm — The Micro-Data Infrastructure (MDI): A Distributed Infrastructure for Harmonised Firm-Level Research Across National Statistical Institutes
+
+Eric J. Bartelsman (Vrije Universiteit Amsterdam), Filippo Dimauro (Halle Institute for Economic Research (IWH)), Javier Miranda (Friedrich Schiller University Jena)
+
+## 5:15 pm — An Economic Geography Dataset of U.S. Skill Specialization, Relatedness, & Complexity
+
+Anthony Howell (Arizona State University), Maryann Feldman (Arizona State University and NBER), Lauren Lanahan (University of Oregon), Nikhil Kalathil (Carnegie Mellon University), Evan Johnson (University of North Carolina at Chapel Hill)
+
+---
+
+**5:30 pm** — Adjourn
+
+**6:00 pm** — Reception and group dinner (Charles Room, Royal Sonesta Hotel)
+
+---
+
+# Saturday, December 5
+
+**8:30 am** — Continental breakfast
+
+## 9:00 am — 2026 i3 Fellows presentations
+
+- [Georgi Demirev](../../fellows/current/georgi-demirev/index.qmd) (Northwestern University)
+- [Eliana Diodati](../../fellows/current/eliana-diodati/index.qmd) (University of Turin)
+- [Yujing Huang](../../fellows/current/yujing-huang/index.qmd) (University of California, Los Angeles)
+- [Taoyu Long](../../fellows/current/taoyu-long/index.qmd) (University of Georgia)
+- [Piyasha Majumdar](../../fellows/current/piyasha-majumdar/index.qmd) (Virginia Tech)
+- [Marco Panunzi](../../fellows/current/marco-panunzi/index.qmd) (Stanford University)
+- [Randol Yao](../../fellows/current/randol-yao/index.qmd) (Massachusetts Institute of Technology)
+- [Yanuo Zhou](../../fellows/current/yanou-zhou/index.qmd) (University of Toronto)
+
+---
+
+**10:30 am** — Break
+
+## 10:45 am — Scientific Work
+
+Joseph Emmens (CUNEF Universidad), Jingnan Liu (University of Illinois Urbana-Champaign), Ana Trišović (Massachusetts Institute of Technology), Neil Thompson (Massachusetts Institute of Technology)
+
+[Slides (PDF)](https://conference.nber.org/conf_papers/f252083/f252083.slides.pdf)
+
+## 11:15 am — Dataset on Publication-Level Use of Scientific Equipment (PULSE)
+
+Jungkyu Suh (New York University)
+
+---
+
+**11:45 am** — Break
+
+## 12:00 pm — Constructing Open Data for the Alzheimer’s Disease and Related Dementias Innovation System
+
+Lucy Xiaolu Wang (University of Massachusetts, Amherst)
+
+---
+
+**12:30 pm** — Adjourn and lunch (Somerset Room)

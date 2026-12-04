@@ -5,8 +5,8 @@ description: "The Innovation Information Initiative granted five fellowships to 
 author: "Agnes Cameron"
 date: "2024-10-04"
 image: images/2023_fellows.png
-categories: [fellows, announcement, featured]
-featured: true
+categories: [fellows, announcement]
+featured: false
 ---
 
 The Innovation Information Initiative awarded five fellowships to PhD students focused on innovation research in 2023. Four of these fellows presented their work at the December Technical Working Group meeting.
