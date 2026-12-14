@@ -2,7 +2,7 @@
 title: "Olena Bogdan"
 subtitle: "Harvard University"
 description: |
-  Olena tracks roughly 147,000 patents held by U.S. public companies that went bankrupt between 1981 and 2012. The project identifies which patents were sold and to whom, which remained in force, and which lapsed.
+  Tracks the ~147,000 patents held by US public firms that went bankrupt (1981–2012): which were sold and to whom, which stayed in force, and which lapsed.
 cohort: 2027
 # Photo source: https://olenavbogdan.github.io/
 image: images/photo.jpg

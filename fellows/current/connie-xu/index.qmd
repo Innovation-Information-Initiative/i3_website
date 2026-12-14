@@ -2,7 +2,7 @@
 title: "Connie Xu"
 subtitle: "Harvard University"
 description: |
-  Connie uses the methods sections of papers in PubMed Central to identify the reagents, kits, antibodies, and suppliers scientists report using. The dataset links these research inputs to individual scientists.
+  Extracts the research inputs scientists report using (reagents, kits, antibodies, suppliers) from PubMed Central methods sections, linked to scientists.
 cohort: 2027
 # Photo source: https://conniexu75.github.io/
 image: images/photo.jpg

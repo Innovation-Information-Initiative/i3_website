@@ -2,7 +2,7 @@
 title: "Miriam Gold"
 subtitle: "UC Berkeley"
 description: |
-  Miriam is digitizing records of machinery competitions at U.S. state fairs from 1850 to 1910 and linking details about entrants, machines, prizes, and field trials to patents and census records.
+  Digitizes US state fair machine competitions, 1850–1910 (entrants, machines, prizes, field trials), linked to patents and census records.
 cohort: 2027
 # Photo source: https://miriam-gold.github.io/ (photo by Jason Smith)
 image: images/photo.jpg

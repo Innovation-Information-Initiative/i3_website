@@ -2,7 +2,7 @@
 title: "Selene Cueva"
 subtitle: "Boston University"
 description: |
-  Selene is building an open crosswalk that links U.S. biomedical authors in OpenAlex (2000–2024) to their organizations, departments, and principal investigators’ labs.
+  Builds an open crosswalk placing US biomedical authors in OpenAlex (2000–2024) within their organization, department, and PI lab.
 cohort: 2027
 # Photo source: https://www.bu.edu/questrom/profiles/selene-cueva-madrid/
 image: images/photo.jpg

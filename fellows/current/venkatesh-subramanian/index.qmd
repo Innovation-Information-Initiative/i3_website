@@ -2,7 +2,7 @@
 title: "Venkatesh Subramanian"
 subtitle: "UT Dallas"
 description: |
-  Venkatesh measures innovation in combating antimicrobial resistance by classifying scientific papers, NIH grants, patents, and clinical trials according to WHO and NIH research priorities.
+  Measures antimicrobial-resistance innovation by classifying papers, NIH grants, patents, and clinical trials against WHO and NIH research priorities.
 cohort: 2027
 # Photo source: https://venkatsub.com/
 image: images/photo.jpg

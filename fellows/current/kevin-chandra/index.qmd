@@ -2,7 +2,7 @@
 title: "Kevin Chandra"
 subtitle: "Boston University"
 description: |
-  Kevin is building a database of organizations that scientific papers acknowledge for contributions beyond co-authorship or funding.
+  Builds a database of organizations acknowledged in scientific papers that contributed to the research beyond co-authorship or funding.
 cohort: 2027
 # Photo source: https://www.bu.edu/questrom/profiles/kevin-chandra/
 image: images/photo.jpg

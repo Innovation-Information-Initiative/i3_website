@@ -2,7 +2,7 @@
 title: "Hansen Zhang"
 subtitle: "Duke University"
 description: |
-  Hansen uses large language models to classify scientific citations in patents by what each study contributes—foundational ideas, methods, data, or background information. The project links these classifications to Reliance on Science and OpenAlex.
+  Uses LLMs to classify what patents draw from the science they cite (foundation, method, data, background), linked to Reliance on Science and OpenAlex.
 cohort: 2027
 # Photo source: https://dukeisp.org/
 image: images/photo.jpg
