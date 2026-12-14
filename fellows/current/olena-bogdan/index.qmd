@@ -1,0 +1,13 @@
+---
+title: "Olena Bogdan"
+subtitle: "Harvard University"
+cohort: 2027
+# Photo source: https://olenavbogdan.github.io/
+image: images/photo.jpg
+about:
+  template: solana
+  image-width: 250px
+  image-shape: rectangle
+---
+
+**i3 Fellow, 2027 Cohort**

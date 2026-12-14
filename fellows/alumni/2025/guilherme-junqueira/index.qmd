@@ -1,0 +1,11 @@
+---
+title: "Guilherme Junqueira"
+subtitle: "University of Florida, Finance"
+description: |
+  A new comprehensive dataset documenting financing sources for young innovative firms.
+cohort: 2025
+aliases:
+  - /fellows/alumni/guilherme-junqueira/index.html
+---
+
+**i3 Fellow, 2025 Cohort**

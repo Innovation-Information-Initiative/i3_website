@@ -1,0 +1,13 @@
+---
+title: "Hansen Zhang"
+subtitle: "Duke University"
+cohort: 2027
+# Photo source: https://dukeisp.org/
+image: images/photo.jpg
+about:
+  template: solana
+  image-width: 250px
+  image-shape: rectangle
+---
+
+**i3 Fellow, 2027 Cohort**

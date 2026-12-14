@@ -55,14 +55,14 @@ Anthony Howell (Arizona State University), Maryann Feldman (Arizona State Univer
 
 ## 9:00 am — 2026 i3 Fellows presentations
 
-- [Georgi Demirev](../../fellows/current/georgi-demirev/index.qmd) (Northwestern University)
-- [Eliana Diodati](../../fellows/current/eliana-diodati/index.qmd) (University of Turin)
-- [Yujing Huang](../../fellows/current/yujing-huang/index.qmd) (University of California, Los Angeles)
-- [Taoyu Long](../../fellows/current/taoyu-long/index.qmd) (University of Georgia)
-- [Piyasha Majumdar](../../fellows/current/piyasha-majumdar/index.qmd) (Virginia Tech)
-- [Marco Panunzi](../../fellows/current/marco-panunzi/index.qmd) (Stanford University)
-- [Randol Yao](../../fellows/current/randol-yao/index.qmd) (Massachusetts Institute of Technology)
-- [Yanuo Zhou](../../fellows/current/yanou-zhou/index.qmd) (University of Toronto)
+- [Georgi Demirev](../../fellows/alumni/2026/georgi-demirev/index.qmd) (Northwestern University)
+- [Eliana Diodati](../../fellows/alumni/2026/eliana-diodati/index.qmd) (University of Turin)
+- [Yujing Huang](../../fellows/alumni/2026/yujing-huang/index.qmd) (University of California, Los Angeles)
+- [Taoyu Long](../../fellows/alumni/2026/taoyu-long/index.qmd) (University of Georgia)
+- [Piyasha Majumdar](../../fellows/alumni/2026/piyasha-majumdar/index.qmd) (Virginia Tech)
+- [Marco Panunzi](../../fellows/alumni/2026/marco-panunzi/index.qmd) (Stanford University)
+- [Randol Yao](../../fellows/alumni/2026/randol-yao/index.qmd) (Massachusetts Institute of Technology)
+- [Yanuo Zhou](../../fellows/alumni/2026/yanou-zhou/index.qmd) (University of Toronto)
 
 ---
 

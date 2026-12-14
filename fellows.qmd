@@ -7,11 +7,10 @@ listing:
 - id: fellows-current
   sort: "title asc"
   type: grid
-  fields: [image, title, subtitle, description]
+  fields: [image, title, subtitle]
   grid-item-align: center
   grid-columns: 4
   image-height: 350px
-  max-description-length: 500
   contents:
     - fellows/current/*/index.qmd
 
@@ -26,7 +25,7 @@ listing:
     description: "Research Topic"
     cohort: "Cohort"
   contents:
-    - fellows/alumni/*/index.qmd
+    - fellows/alumni/*/*/index.qmd
 
 page-navigation: false
 title-block-banner: false
@@ -36,13 +35,13 @@ toc: false
 {{< include /files/includes/_msclarity.qmd >}}
 
 <style>
-#fellows-current .listing-item .listing-image img {
+#listing-fellows-current img.thumbnail-image {
   object-fit: cover !important;
   object-position: top center !important;
 }
 </style>
 
-## Current Fellows (2026)
+## Current Fellows (2027)
 
 :::{#fellows-current}
 :::
