@@ -1,0 +1,62 @@
+---
+title: "2027 i3 Open Data Fellows"
+subtitle: "Fellows program announcement"
+description: "The Innovation Information Initiative awarded eight fellowships to PhD students studying innovation as part of its 2027 Open Data Fellows program."
+hide-description: true
+author: "Innovation Information Initiative"
+date: "2026-12-04"
+image: images/fellows_2027.jpeg
+image-alt: "Abstract swirls of teal, navy, rust, and gold"
+categories: [fellows, announcement]
+featured: true
+---
+
+{{< meta description >}} The [fellows’ projects](../../fellows.qmd) range from digitizing records of machine competitions at US state fairs to tracing the fate of patents after bankruptcy.
+
+## Fellows and Projects
+
+### Connie Xu (Harvard University)
+
+Extracts the research inputs scientists report using (reagents, kits, antibodies, suppliers) from PubMed Central methods sections, linked to scientists.
+
+---
+
+### Hansen Zhang (Duke University)
+
+Uses LLMs to classify what patents draw from the science they cite (foundation, method, data, background), linked to Reliance on Science and OpenAlex.
+
+---
+
+### Kevin Chandra (Boston University)
+
+Builds a database of organizations acknowledged in scientific papers that contributed to the research beyond co-authorship or funding.
+
+---
+
+### Miriam Gold (UC Berkeley)
+
+Digitizes US state fair machine competitions, 1850–1910 (entrants, machines, prizes, field trials), linked to patents and census records.
+
+---
+
+### Olena Bogdan (Harvard University)
+
+Tracks the ~147,000 patents held by US public firms that went bankrupt (1981–2012): which were sold and to whom, which stayed in force, and which lapsed.
+
+---
+
+### Selene Cueva (Boston University)
+
+Builds an open crosswalk placing US biomedical authors in OpenAlex (2000–2024) within their organization, department, and PI lab.
+
+---
+
+### Venkatesh Subramanian (UT Dallas)
+
+Measures antimicrobial-resistance innovation by classifying papers, NIH grants, patents, and clinical trials against WHO and NIH research priorities.
+
+---
+
+### Yile Chen (UBC Sauder)
+
+Creates a “remedial innovation” dataset linking hazard-creating technologies to the safety inventions that fix them, and to who makes those fixes.
