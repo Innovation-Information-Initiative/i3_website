@@ -1,6 +1,8 @@
 ---
 title: "Yile Chen"
 subtitle: "UBC Sauder"
+description: |
+  Yile is building a dataset on “remedial innovation.” It links technologies that create hazards to the safety inventions that address those hazards and identifies who develops each fix.
 cohort: 2027
 # Photo source: https://www.sauder.ubc.ca/thought-leadership/divisions/finance/people
 image: images/photo.jpg

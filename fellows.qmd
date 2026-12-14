@@ -7,10 +7,11 @@ listing:
 - id: fellows-current
   sort: "title asc"
   type: grid
-  fields: [image, title, subtitle]
+  fields: [image, title, subtitle, description]
   grid-item-align: center
   grid-columns: 4
   image-height: 350px
+  max-description-length: 500
   contents:
     - fellows/current/*/index.qmd
 
