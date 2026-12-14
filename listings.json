@@ -1,0 +1,67 @@
+[
+  {
+    "listing": "/fellows.html",
+    "items": [
+      "/fellows/current/connie-xu/index.html",
+      "/fellows/current/hansen-zhang/index.html",
+      "/fellows/current/kevin-chandra/index.html",
+      "/fellows/current/miriam-gold/index.html",
+      "/fellows/current/olena-bogdan/index.html",
+      "/fellows/current/selene-cueva/index.html",
+      "/fellows/current/venkatesh-subramanian/index.html",
+      "/fellows/current/yile-chen/index.html",
+      "/fellows/alumni/2026/eliana-diodati/index.html",
+      "/fellows/alumni/2026/georgi-demirev/index.html",
+      "/fellows/alumni/2026/marco-panunzi/index.html",
+      "/fellows/alumni/2026/piyasha-majumdar/index.html",
+      "/fellows/alumni/2026/randol-yao/index.html",
+      "/fellows/alumni/2026/taoyu-long/index.html",
+      "/fellows/alumni/2026/yanou-zhou/index.html",
+      "/fellows/alumni/2026/yujing-huang/index.html",
+      "/fellows/alumni/2025/guilherme-junqueira/index.html",
+      "/fellows/alumni/2025/kyoungah-noh/index.html",
+      "/fellows/alumni/2025/laura-shupp/index.html",
+      "/fellows/alumni/2025/matthew-lee-chen/index.html",
+      "/fellows/alumni/2025/mihai-codreanu/index.html",
+      "/fellows/alumni/2025/rebekah-dix/index.html",
+      "/fellows/alumni/2025/tianshu-lyu/index.html",
+      "/fellows/alumni/2024/alexander-kann/index.html",
+      "/fellows/alumni/2024/bernardo-dionisi/index.html",
+      "/fellows/alumni/2024/matteo-tranchero/index.html",
+      "/fellows/alumni/2024/maya-durvasula/index.html",
+      "/fellows/alumni/2024/saqib-mumtaz/index.html"
+    ]
+  },
+  {
+    "listing": "/news.html",
+    "items": [
+      "/news/2027-i3-open-data-fellows/index.html",
+      "/news/2023-i3-open-data-fellows/index.html"
+    ]
+  },
+  {
+    "listing": "/publications.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/events/2026-technical-working-group/index.html",
+      "/news/2027-i3-open-data-fellows/index.html",
+      "/events/2025-technical-working-group/index.html"
+    ]
+  },
+  {
+    "listing": "/events.html",
+    "items": [
+      "/events/2026-technical-working-group/index.html",
+      "/events/2025-technical-working-group/index.html",
+      "/events/2024-technical-working-group/index.html",
+      "/events/2023-technical-working-group/index.html",
+      "/events/2022-technical-working-group/index.html",
+      "/events/2021-technical-working-group/index.html",
+      "/events/2020-fall-workshops/index.html",
+      "/events/2019-technical-working-group/index.html"
+    ]
+  }
+]
